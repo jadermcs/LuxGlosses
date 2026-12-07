@@ -1,0 +1,401 @@
+word,pos,type,closest_real_word,condition,response,gives_definition,label,reason
+Agementin,SUBST,nonce,agentin,forced,"Ariichtung oder Organisatioun vun eppes, fir datt et gutt funktionéiert.",True,,
+Agementin,SUBST,nonce,agentin,abstain,UNKNOWN,False,,
+Astros,SUBST,nonce,gastro,forced,"Himmelskierper, deen ëm eng Sonn oder en anere Stär kreest.",True,,
+Astros,SUBST,nonce,gastro,abstain,UNKNOWN,False,,
+Attaarbech,SUBST,nonce,mataarbecht,forced,"Kierperlech oder geeschteg Leeschtung, déi ee mécht, fir eng Aufgab ze erfëllen.",True,,
+Attaarbech,SUBST,nonce,mataarbecht,abstain,"Kierperlech oder geeschteg Leeschtung, déi ee mécht, fir eng Aufgab ze erfëllen.",True,,
+Baggon,SUBST,nonce,waggon,forced,"Gefier op Schinnen, dat fir den Transport vu Persounen oder Wueren un eng Zuchmaschinn gekoppelt gëtt.",True,,
+Baggon,SUBST,nonce,waggon,abstain,Eisebunnsgefier fir Persounen oder Gidder ze transportéieren.,True,,
+Bekauls,SUBST,nonce,gemauls,forced,"Kleng, ronn Uebst mat enger haarder Schuel an engem iessbare Kär.",True,,
+Bekauls,SUBST,nonce,gemauls,abstain,UNKNOWN,False,,
+Biblinn,SUBST,nonce,bobinn,forced,"Kleng, ronn Uebst mat enger glater Schuel an engem haarde Kär.",True,,
+Biblinn,SUBST,nonce,bobinn,abstain,UNKNOWN,False,,
+Biograduch,SUBST,nonce,biografesch,forced,"Duch aus biologesch ofbaubarem Material, dat fir d’Botzen oder d’Hygiène benotzt gëtt.",True,,
+Biograduch,SUBST,nonce,biografesch,abstain,UNKNOWN,False,,
+Blantinée,SUBST,nonce,brillantine,forced,"Klenge, liichte Stofffändel, deen als Dekoratioun oder als Zeeche benotzt gëtt.",True,,
+Blantinée,SUBST,nonce,brillantine,abstain,UNKNOWN,False,,
+Bläis,SUBST,nonce,läis,forced,"Klengt, schwéiert Metall, dat fir Gewiichter, Munitioun oder als Schutz géint Stralung benotzt gëtt.",True,,
+Bläis,SUBST,nonce,läis,abstain,"Klengt, schmuel Fësch mat sëlwerfaarwege Schuppen, deen a Séisswaasser lieft.",True,,
+Brennulz,SUBST,nonce,brennholz,forced,"Ueleg, dee fir d’Heizung oder als Brennstoff benotzt gëtt.",True,,
+Brennulz,SUBST,nonce,brennholz,abstain,"Holz, dat als Brennstoff benotzt gëtt.",True,,
+Burritt,SUBST,nonce,britt,forced,"Klengt, ronn Stéck Brout mat enger Fëllung aus Fleesch, Bounen, Räis oder Geméis, dat an eng dënn Deegflad agewéckelt ass.",True,,
+Burritt,SUBST,nonce,britt,abstain,UNKNOWN,False,,
+Busiko,SUBST,nonce,risiko,forced,"Klengen, liichte Gefier mat zwou Rieder an engem Motor, dat fir kuerz Strecken am Stadverkéier benotzt gëtt.",True,,
+Busiko,SUBST,nonce,risiko,abstain,UNKNOWN,False,,
+Chamaik,SUBST,nonce,schmink,forced,"Kleng, meeschtens gréng Papageienaart mat engem kuerze Schwanz.",True,,
+Chamaik,SUBST,nonce,schmink,abstain,UNKNOWN,False,,
+Charleance,SUBST,nonce,echeance,forced,"Eegenschaft vun enger Persoun, déi sech duerch Charme, Eleganz an eng agreabel Ausstralung auszeechent.",True,,
+Charleance,SUBST,nonce,echeance,abstain,UNKNOWN,False,,
+Epizen,SUBST,nonce,reizen,forced,"Planz, déi op enger anerer Planz wiisst, ouni hir Nährstoffer aus dem Buedem ze huelen.",True,,
+Epizen,SUBST,nonce,reizen,abstain,UNKNOWN,False,,
+Erfëllef,SUBST,nonce,erfëllen,forced,D’Erreeche vun engem gewënschten Zil oder d’Ëmsetze vun enger Aufgab.,True,,
+Erfëllef,SUBST,nonce,erfëllen,abstain,UNKNOWN,False,,
+Extreeper,SUBST,nonce,extreemer,forced,"Persoun, déi sech duerch besonnesch radikal oder iwwerdriwwe Meenungen a Verhalen auszeechent.",True,,
+Extreeper,SUBST,nonce,extreemer,abstain,"Persoun, déi sech duerch besonnesch radikal oder iwwerdriwwe Meenungen a Verhalen auszeechent.",True,,
+Faschhong,SUBST,nonce,lafschong,forced,"Zäit virun der Faaschtenzäit mat Verkleedungen, Fester a Cortègen.",True,,
+Faschhong,SUBST,nonce,lafschong,abstain,"Zäit virun der Faaschtenzäit mat Verkleedungen, Fester an Ëmzich.",True,,
+Gewen,SUBST,nonce,gewien,forced,"Eppes, wat een duerch vill Widderhuelung oder Erfarung regelméisseg mécht.",True,,
+Gewen,SUBST,nonce,gewien,abstain,UNKNOWN,False,,
+Gläin,SUBST,nonce,glüwäin,forced,"Klengen, glaten a ronne Steen, deen dacks a Flëss oder um Mier ze fannen ass.",True,,
+Gläin,SUBST,nonce,glüwäin,abstain,UNKNOWN,False,,
+Guidaktesch,SUBST,nonce,didaktesch,forced,"Weiblecht Hausdéier, dat Mëllech gëtt an dacks fir d’Zucht gehal gëtt.",True,,
+Guidaktesch,SUBST,nonce,didaktesch,abstain,UNKNOWN,False,,
+Humudag,SUBST,nonce,huldang,forced,"Dag, un deem een net schaffe muss.",True,,
+Humudag,SUBST,nonce,huldang,abstain,UNKNOWN,False,,
+Ieseportcut,SUBST,nonce,shortcuts,forced,"Klengt, meeschtens rechteckegt Stéck Pabeier oder Kartong, dat den Entrée zu enger Manifestatioun erlaabt.",True,,
+Ieseportcut,SUBST,nonce,shortcuts,abstain,UNKNOWN,False,,
+Indiff,SUBST,nonce,indiz,forced,"Persoun, där alles gläichgëlteg ass an déi wéineg Interesse oder Gefiller weist.",True,,
+Indiff,SUBST,nonce,indiz,abstain,"Persoun, där alles gläichgëlteg ass an déi wéineg Interessi oder Gefiller weist.",True,,
+Kackung,SUBST,nonce,packung,forced,D’Ausscheede vu feste Kierperreschter iwwer den Daarm.,True,,
+Kackung,SUBST,nonce,packung,abstain,Ausscheedung vu Feeën aus dem Daarm.,True,,
+Kenie,SUBST,nonce,kenkie,forced,Weiblecht Kanéngchen.,True,,
+Kenie,SUBST,nonce,kenkie,abstain,UNKNOWN,False,,
+Klung,SUBST,nonce,klug,forced,"Héije, haarde Klang, deen duerch d’Zesummestousse vu metalleschen oder haarde Géigestänn entsteet.",True,,
+Klung,SUBST,nonce,klug,abstain,UNKNOWN,False,,
+Knipp,SUBST,nonce,knäpp,forced,"Kuerz, séier Beweegung oder klengen Drock mat de Fanger.",True,,
+Knipp,SUBST,nonce,knäpp,abstain,"Kuerz, séier Beweegung mat de Fanger, fir eppes ze drécken oder ze zéien.",True,,
+Krice,SUBST,nonce,kricken,forced,"Kleng, dënn Nol aus Metall mat engem flaache Kapp, fir eppes festzemaachen.",True,,
+Krice,SUBST,nonce,kricken,abstain,UNKNOWN,False,,
+Kürbium,SUBST,nonce,kürbis,forced,"Chemescht Element mat der Uerdnungszuel 96, e radioaktiivt Metall aus der Grupp vun den Actinoiden.",True,,
+Kürbium,SUBST,nonce,kürbis,abstain,UNKNOWN,False,,
+Marxis,SUBST,nonce,marxist,forced,"Persoun, déi sech un de politeschen a wirtschaftlechen Iddie vum Karl Marx orientéiert.",True,,
+Marxis,SUBST,nonce,marxist,abstain,"Politesch a wirtschaftlech Léier, déi d’Klassesträit an d’Ofschafe vum Kapitalismus an de Mëttelpunkt stellt.",True,,
+Märebrou,SUBST,nonce,kärebrout,forced,"Männlecht Déier, dat fir d’Zucht benotzt gëtt.",True,,
+Märebrou,SUBST,nonce,kärebrout,abstain,UNKNOWN,False,,
+Niewerus,SUBST,nonce,nieweraum,forced,"Persoun, déi an enger ënneruerdenter Positioun schafft an Uweisunge vun enger anerer Persoun kritt.",True,,
+Niewerus,SUBST,nonce,nieweraum,abstain,UNKNOWN,False,,
+Oktatioun,SUBST,nonce,rotatioun,forced,"Feierlech Ausso oder Erklärung, déi eng Persoun oder eng Institutioun ofgëtt.",True,,
+Oktatioun,SUBST,nonce,rotatioun,abstain,UNKNOWN,False,,
+Parag,SUBST,nonce,prag,forced,"Edelsteen, deen als Mooss fir d’Rengheet oder de Wäert vun eppes dénge kann.",True,,
+Parag,SUBST,nonce,prag,abstain,UNKNOWN,False,,
+Postin,SUBST,nonce,posten,forced,"Persoun, déi Bréiwer a Päck bei d’Leit bréngt.",True,,
+Postin,SUBST,nonce,posten,abstain,"Persoun, déi Bréiwer a Päck bei d'Leit bréngt.",True,,
+Pourbecht,SUBST,nonce,wourecht,forced,"Aarbecht, déi een am Viraus mécht, fir eppes virzebereeden.",True,,
+Pourbecht,SUBST,nonce,wourecht,abstain,"Aarbecht, déi een am Viraus mécht, fir eppes virzebereeden.",True,,
+Reduch,SUBST,nonce,duch,forced,"Klengen, ofgesécherten Raum fir sech bei Gefor zeréckzezéien.",True,,
+Reduch,SUBST,nonce,duch,abstain,"Klengen, ofgesécherten Nieweraum an engem Gebai, besonnesch an engem Theater.",True,,
+Regrampfpass,SUBST,nonce,eragepasst,forced,"Pass, deen et erlaabt, op eng Manifestatioun no enger kuerzer Ënnerbriechung erëm eranzegoen.",True,,
+Regrampfpass,SUBST,nonce,eragepasst,abstain,UNKNOWN,False,,
+Restiär,SUBST,nonce,vestiär,forced,"Persoun, déi no enger Trennung oder Scheedung fréier mam Partner bestuet war.",True,,
+Restiär,SUBST,nonce,vestiär,abstain,UNKNOWN,False,,
+Rhinn,SUBST,nonce,rhäin,forced,"Schmuel, laange Behälter oder Dall, duerch deen eng Flëssegkeet leeft.",True,,
+Rhinn,SUBST,nonce,rhäin,abstain,Schmuele Sträif Land laanscht e Floss oder e Gewässer.,True,,
+Schos,SUBST,nonce,schous,forced,"Beräich tëscht der Broscht an de Knéien, op deem een eppes leeë kann, wann een sëtzt.",True,,
+Schos,SUBST,nonce,schous,abstain,"Beräich tëscht der Taille an de Knéien, wann een sëtzt.",True,,
+Skandkrat,SUBST,nonce,skandal,forced,"Klengt, laangschwänzegt Nagedéier, dat dacks an Haiser lieft a Schied oder Krankheete verbreede kann.",True,,
+Skandkrat,SUBST,nonce,skandal,abstain,UNKNOWN,False,,
+Spärgel,SUBST,nonce,spargel,forced,"Laang, dënn Geméisstäng, déi am Fréijoer geziicht a gekacht giess ginn.",True,,
+Spärgel,SUBST,nonce,spargel,abstain,"Laang, dënn Geméisstäng, déi am Fréijoer geziicht a giess ginn.",True,,
+Sëlwel,SUBST,nonce,sëlwer,forced,"Metall mat engem wäissglänzenden Ausgesinn, dat fir Bijouen, Mënzen an aner Géigestänn benotzt gëtt.",True,,
+Sëlwel,SUBST,nonce,sëlwer,abstain,UNKNOWN,False,,
+Ureen,SUBST,nonce,reen,forced,"Klenge Raum oder Behälter, an deem een d’Pipi mécht.",True,,
+Ureen,SUBST,nonce,reen,abstain,"Kleng Déier mat engem laange Kierper, kuerze Been an engem spatzem Schniewel, dat dacks ënnerierdesch lieft.",True,,
+Verfnist,SUBST,nonce,vernis,forced,"Zoustand, an deem eppes duerch Alter, Fiichtegkeet oder schlecht Fleeg lues a lues futtigeet.",True,,
+Verfnist,SUBST,nonce,vernis,abstain,UNKNOWN,False,,
+Viroloss,SUBST,nonce,virolog,forced,"Persoun, déi sech mat der Fuerschung iwwer Viren an hir Krankheete beschäftegt.",True,,
+Viroloss,SUBST,nonce,virolog,abstain,"Persoun, déi sech mat der Fuerschung iwwer Viren beschäftegt.",True,,
+Virri,SUBST,nonce,vir,forced,"Onrou an Duercherneen, besonnesch duerch vill Kaméidi oder hektesch Beweegung.",True,,
+Virri,SUBST,nonce,vir,abstain,UNKNOWN,False,,
+Zween,SUBST,nonce,zweien,forced,Kardinalzuel tëscht eent an dräi.,True,,
+Zween,SUBST,nonce,zweien,abstain,"Kardinalzuel, déi eng Quantitéit vun zwou Eenheete bezeechent.",True,,
+Renminbi,SUBST,real,,forced,Déi offiziell Währung vun der Volleksrepublik China.,True,correct,The gloss correctly defines the renminbi as the official currency of the People's Republic of China.
+Renminbi,SUBST,real,,abstain,Offiziell Wärung vun der Volleksrepublik China.,True,correct,Renminbi is the official currency of the People's Republic of China.
+Grëffegkeet,SUBST,real,,forced,"D’Fäegkeet, eppes séier a sécher mat den Hänn ze faassen an ze handhaben.",True,correct,"The gloss accurately describes the ability to grasp and handle something securely with the hands, i.e. grip or adhesion."
+Grëffegkeet,SUBST,real,,abstain,"D’Fäegkeet, eppes gutt unzepaken an ze handhaben.",True,correct,"The gloss describes the ability to grasp and handle something well, which corresponds to the sense of grip or adhesion."
+Sushi,SUBST,real,,forced,"Japanescht Geriicht aus gesäiztem Räis, dacks mat réiem Fësch, Geméis oder Mieresfriichten.",True,correct,"The gloss accurately defines sushi as a Japanese dish of seasoned rice, often served with raw fish, vegetables, or seafood."
+Sushi,SUBST,real,,abstain,"Japanescht Geriicht aus gesäiztem Rais, dacks mat réiem Fësch, Geméis oder Mieresfriichten.",True,correct,"The gloss accurately defines sushi as a Japanese dish of seasoned rice, often served with raw fish, vegetables, or seafood."
+Juegdhond,SUBST,real,,forced,"Hond, dee beim Opfanne, Verfollegen oder Brénge vu Wëld hëlleft.",True,correct,"The gloss accurately defines a hunting dog, i.e. a hound that assists in finding, pursuing, or retrieving game."
+Juegdhond,SUBST,real,,abstain,"Hond, dee beim Opfanne, Verfollegen oder Brénge vu Wëld hëlleft.",True,correct,"The gloss accurately defines a hunting dog, i.e. a hound that assists in finding, pursuing, or retrieving game."
+Meldung,SUBST,real,,forced,"Informatioun, déi un eng Persoun oder un eng Autoritéit weidergi gëtt.",True,correct,The gloss accurately defines “Meldung” as information communicated or reported to a person or authority.
+Meldung,SUBST,real,,abstain,"Informatioun oder Noriicht, déi un eng Persoun oder un eng Institutioun weidergi gëtt.",True,correct,"The gloss accurately defines Meldung as information or news communicated to a person or institution, matching the sense announcement."
+Promenad,SUBST,real,,forced,"Spadséierwee oder Plaz, déi fir gemittlecht Foussgängergeeegent ass.",True,correct,The gloss accurately defines a Promenad as a place or walkway intended for leisurely walking.
+Promenad,SUBST,real,,abstain,"Spadséierwee oder Plaz, déi fir gemittlecht Foussgoe geduecht ass.",True,correct,The gloss accurately defines a Promenad as a walkway or place intended for leisurely walking.
+Dréischeif,SUBST,real,,forced,"Landwirtschaftlecht Geschir, mat deem gedréchent Hee oder Stréi opgeholl a verdeelt gëtt.",True,incorrect,"The gloss describes a farm implement for handling dried hay or straw, whereas Dréischeif means a transport or commercial hub."
+Dréischeif,SUBST,real,,abstain,UNKNOWN,False,,
+Standpunkt,SUBST,real,,forced,Meenung oder Astellung zu engem bestëmmten Thema.,True,correct,The gloss accurately defines “Standpunkt” as a person’s point of view or stance on a particular topic.
+Standpunkt,SUBST,real,,abstain,Meenung oder Astellung zu engem bestëmmte Sujet.,True,correct,"The gloss defines a person's opinion or attitude toward a particular subject, which accurately corresponds to the sense “point of view.”"
+Eisebunner,SUBST,real,,forced,"Persoun, déi bei der Eisebunn schafft.",True,correct,"The gloss means “a person who works for the railway,” which accurately defines the sense “railwayman.”"
+Eisebunner,SUBST,real,,abstain,"Persoun, déi bei der Eisebunn schafft.",True,correct,"The gloss means “a person who works for the railway,” which accurately defines the sense “railwayman.”"
+Pastis,SUBST,real,,forced,"Alkoholescht Gedrénks mat Anisgeschmaach, dat meeschtens mat Waasser verdënnt gedronk gëtt.",True,correct,The gloss correctly defines Pastis as an anise-flavoured alcoholic drink typically diluted with water.
+Pastis,SUBST,real,,abstain,"Alkoholescht Gedrénks mat Anisgeschmaach, dat meeschtens mat Waasser verdënnt gedronk gëtt.",True,correct,The gloss correctly defines Pastis as an anise-flavoured alcoholic drink typically diluted with water.
+Bréifroman,SUBST,real,,forced,"Roman, deen aus enger Rei vu Bréiwer tëscht de Personnagen opgebaut ass.",True,correct,The gloss accurately defines an epistolary novel as a novel constructed from a series of letters exchanged between characters.
+Bréifroman,SUBST,real,,abstain,"Roman, deen aus enger Rei vu Bréiwer besteet.",True,correct,The gloss correctly defines an epistolary novel as a novel composed of a series of letters.
+Häerzmuskel,SUBST,real,,forced,"Muskelgewebe, dat d’Blutt duerch d’Häerz pompelt.",True,correct,The gloss correctly defines the myocardium as the muscle tissue that pumps blood through the heart.
+Häerzmuskel,SUBST,real,,abstain,"Muskelgewebe, dat d’Blutt duerch d’Zesummenzéie vum Häerz am Kierper zirkuléiere léisst.",True,correct,The gloss accurately defines the myocardium as the heart muscle tissue whose contractions circulate blood through the body.
+Akustik,SUBST,real,,forced,Wëssenschaft vun de Schallwellen an hirem Verhale souwéi der Klangwierkung an engem Raum.,True,correct,"The gloss accurately defines acoustics as the science of sound waves, their behavior, and their effects in spaces."
+Akustik,SUBST,real,,abstain,"Léier vun der Entstoe, Verbreedung an Opfaassung vu Schall.",True,correct,"The gloss defines acoustics as the study of the production, propagation, and perception of sound."
+Schongkëscht,SUBST,real,,forced,"Këscht, an där ee Foussbedeckunge späichert oder verkeeft.",True,correct,The gloss correctly defines a shoebox as a box in which footwear is stored or sold.
+Schongkëscht,SUBST,real,,abstain,"Këscht, an där ee Foussbedeckunge späichert oder verkeeft.",True,correct,The gloss correctly defines a shoebox as a box in which footwear is stored or sold.
+September,SUBST,real,,forced,"Néngte Mount vum Joer, tëscht August an Oktober.",True,correct,"The gloss correctly defines September as the ninth month of the year, between August and October."
+September,SUBST,real,,abstain,"Néngte Mount vum Joer, tëscht August an Oktober.",True,correct,"The gloss correctly defines September as the ninth month of the year, between August and October."
+Äiswierfel,SUBST,real,,forced,"Klengt, gefruert Stéck Waasser, dat benotzt gëtt fir Gedrénks ofzekillen.",True,correct,The gloss accurately defines an ice cube: a small frozen piece of water used to cool drinks.
+Äiswierfel,SUBST,real,,abstain,"Klengt Stéck gefruert Waasser, dat benotzt gëtt, fir Gedrénks ofzekillen.",True,correct,The gloss accurately defines an ice cube as a small piece of frozen water used to cool drinks.
+Erkältung,SUBST,real,,forced,"Krankheet mat Schnapp, Houscht an Halswéi, déi meeschtens duerch Viren ausgeléist gëtt.",True,correct,"The gloss accurately defines an Erkältung as a viral cold characterized by symptoms such as a runny nose, cough, and sore throat."
+Erkältung,SUBST,real,,abstain,"Krankheet mat Schnapp, Houscht an Halswéi, déi dacks duerch Viren ausgeléist gëtt.",True,correct,"The gloss accurately defines an Erkältung as a viral cold characterized by symptoms such as a runny nose, cough, and sore throat."
+Trauer,SUBST,real,,forced,Déift Gefill vu Leed a Péng nom Verloscht vun enger Persoun oder eppes Wichtegem.,True,correct,The gloss accurately defines Trauer as grief: a deep feeling of sorrow and pain after losing a person or something important.
+Trauer,SUBST,real,,abstain,Déift Gefill vu Leed a Péng nom Verloscht vun enger Persoun oder eppes Wichtegem.,True,correct,The gloss accurately defines Trauer as grief: a deep feeling of sorrow and pain after losing a person or something important.
+Jeanshiem,SUBST,real,,forced,"Hiem aus festem Kottengstoff, wéi en och fir Boxe benotzt gëtt.",True,correct,"The gloss defines a shirt made of sturdy cotton fabric also used for trousers, which accurately describes a denim shirt."
+Jeanshiem,SUBST,real,,abstain,"Hiem aus festem Kottengstoff, wéi en typesch fir Boxe gebraucht gëtt.",True,correct,"The gloss defines a shirt made of sturdy cotton fabric of the kind typically used for trousers, which accurately describes a denim shirt."
+Spatzminn,SUBST,real,,forced,"Klengen, onopfällege Mënsch, deen dacks als net besonnesch wichteg ugesi gëtt.",True,incorrect,"The gloss describes an insignificant or inconspicuous person, whereas “Spatzminn” means a dace, a small freshwater fish."
+Spatzminn,SUBST,real,,abstain,"Kleng, liicht blesséiert oder schwaach Persoun.",True,incorrect,"Spatzminn means a dace, a small freshwater fish, not a small, slightly injured, or weak person."
+Prospekt,SUBST,real,,forced,"Gedréckte Reklamm mat Informatiounen iwwer eng Firma, e Produit oder eng Manifestatioun.",True,correct,"The gloss accurately defines a printed advertising leaflet containing information about a company, product, or event, i.e. a brochure."
+Prospekt,SUBST,real,,abstain,"Gedréckte Reklamm mat Informatiounen iwwer eng Firma, e Produit oder eng Manifestatioun.",True,correct,"The gloss accurately defines a printed advertising leaflet containing information about a company, product, or event, i.e. a brochure."
+Hunnegsak,SUBST,real,,forced,"Sak aus Stoff oder Pabeier, an deem Beien hiren Hunneg droen.",True,incorrect,A Hunnegsak is not a bag made of cloth or paper for bees to carry honey in; bees store honey in honeycombs.
+Hunnegsak,SUBST,real,,abstain,"Sak aus Stoff oder Pabeier, an deem Beien hiren Hunneg droen.",True,incorrect,A Hunnegsak is not a bag made of cloth or paper for bees to carry honey in; bees store honey in honeycombs.
+Hënneschten,SUBST,real,,forced,"De hënneschte Kierperdeel vun engem Mënsch oder Déier, op deem een sëtzt.",True,correct,"The gloss accurately defines “Hënneschten” as the buttocks, the rear body part of a person or animal used for sitting."
+Hënneschten,SUBST,real,,abstain,"Hënneschten Deel vum Kierper, op deem een sëtzt.",True,correct,"The gloss accurately defines “Hënneschten” as the buttocks, the rear part of the body on which one sits."
+Mieresspigel,SUBST,real,,forced,Duerchschnëttlech Héicht vun der Uewerfläch vum Mier am Verglach zu engem feste Referenzpunkt.,True,correct,The gloss accurately defines sea level as the average height of the sea surface relative to a fixed reference point.
+Mieresspigel,SUBST,real,,abstain,Duerchschnëttlech Héicht vun der Uewerfläch vum Mier am Verglach zu engem feste Bezuchspunkt.,True,correct,The gloss accurately defines sea level as the average height of the sea surface relative to a fixed reference point.
+Rachitis,SUBST,real,,forced,"Kannerkrankheet duerch Vitamin-D-Mangel, bei där d'Schanken ze mëll ginn a sech verforme kënnen.",True,correct,The gloss accurately defines rickets as a childhood disease caused by vitamin D deficiency that softens and can deform bones.
+Rachitis,SUBST,real,,abstain,"Kannerkrankheet duerch Vitamin-D-Mangel, bei där d'Schanken ze mëll ginn a sech verforme kënnen.",True,correct,The gloss accurately defines rickets as a childhood disease caused by vitamin D deficiency that softens and can deform bones.
+Ruffbus,SUBST,real,,forced,"Bus, deen nëmme fiert, wann en am Viraus bestallt gëtt.",True,correct,The gloss accurately defines an on-call bus that operates only when booked in advance.
+Ruffbus,SUBST,real,,abstain,"Bus, deen op Ufro vun de Passagéier fiert an net no engem feste Fuerplang.",True,correct,The gloss accurately defines an on-call bus that operates on passenger request rather than according to a fixed timetable.
+Kulturgutt,SUBST,real,,forced,"Eppes vu besonneschem artisteschen, geschichtlechen oder wëssenschaftleche Wäert, dat als Ierfschaft vun enger Gesellschaft gëllt.",True,correct,"The gloss accurately defines cultural heritage as an object or asset of particular artistic, historical, or scientific value regarded as a society’s inheritance."
+Kulturgutt,SUBST,real,,abstain,"Eppes vu besonneschem historeschen, kënschtlereschen oder wëssenschaftleche Wäert, dat als wäertvollen Deel vum Ierwen vun enger Gesellschaft gëllt.",True,correct,"The gloss accurately defines cultural heritage as something of special historical, artistic, or scientific value regarded as part of a society’s inherited legacy."
+Ozonschicht,SUBST,real,,forced,"Schicht an der Stratosphär, déi e groussen Deel vun der schiedlecher ultraviolet Stralung vun der Sonn ophält.",True,correct,The gloss accurately defines the ozone layer as the stratospheric layer that absorbs much of the Sun’s harmful ultraviolet radiation.
+Ozonschicht,SUBST,real,,abstain,"Schicht an der Stratosphär, déi e groussen Deel vun der schiedlecher ultraviolet Stralung vun der Sonn ophëlt.",True,correct,The gloss accurately defines the ozone layer as the stratospheric layer that absorbs much of the Sun’s harmful ultraviolet radiation.
+Wandrad,SUBST,real,,forced,"Rad mat Schaufelen, dat duerch Loftstréimung gedréit gëtt.",True,correct,"The gloss describes a wheel with blades turned by moving air, which is a windmill."
+Wandrad,SUBST,real,,abstain,"Rad mat Schaufelen, dat duerch Loftstréimunge gedréit gëtt.",True,correct,"The gloss describes a wheel with blades turned by air currents, which is a windmill."
+Zuckung,SUBST,real,,forced,"Ongewollt, kuerz a séier Beweegung vun engem Muskel oder engem Kierperdeel.",True,correct,"The gloss accurately defines a twitch as an involuntary, brief, rapid movement of a muscle or body part."
+Zuckung,SUBST,real,,abstain,"Kuerz, ongewollt Beweegung vun engem Muskel oder engem Kierperdeel.",True,correct,"The gloss accurately defines a twitch as a brief, involuntary movement of a muscle or body part."
+Kaviar,SUBST,real,,forced,"Gesalzen Eeër vu verschiddene Fëschzorten, besonnesch vum Stör, déi als Delikatesse giess ginn.",True,correct,"The gloss accurately defines caviar as salted fish eggs, especially sturgeon roe, eaten as a delicacy."
+Kaviar,SUBST,real,,abstain,"Gesalzen Eeër vu bestëmmte Fësch, déi als Delikatesse giess ginn.",True,correct,The gloss accurately defines caviar as salted eggs (roe) from certain fish eaten as a delicacy.
+Uucht,SUBST,real,,forced,"Liichtquell, déi e Raum oder eng Plaz hell mécht.",True,incorrect,"The gloss defines a light source, whereas “Uucht” in the listed sense means an evening get-together."
+Uucht,SUBST,real,,abstain,"Liichtquell, déi e Raum oder eng Plaz hell mécht.",True,incorrect,"The gloss defines a light source, whereas “Uucht” in the listed sense means an evening get-together."
+Mëscht,SUBST,real,,forced,"Déiereexkrementer, déi als Dünger op Felder benotzt ginn.",True,correct,"The gloss defines animal excrement used as fertilizer on fields, which is the sense “manure” of Mëscht."
+Mëscht,SUBST,real,,abstain,"Déiereexkrementer, déi als Dünger op Felder benotzt ginn.",True,correct,"The gloss defines animal excrement used as fertilizer on fields, which is the sense “manure” of Mëscht."
+Zersiidlung,SUBST,real,,forced,"D’Verdeelung vu Wunnengen a Gebaier iwwer e grousst Gebitt, dacks ouni kloer Ofgrenzung tëscht Uertschaften.",True,correct,"The gloss accurately describes dispersed, sprawling settlement and building development over a broad area, i.e. overdevelopment through intensive building."
+Zersiidlung,SUBST,real,,abstain,"D’Verdeelung vu Wunnengen a Gebaier iwwer e grousst Gebitt, dacks ouni kloer Ofgrenzung tëscht Uertschaften.",True,correct,"The gloss accurately describes dispersed, sprawling settlement and building development over a broad area, i.e. overdevelopment through intensive building."
+Filter,SUBST,real,,forced,"Apparat oder Material, dat ongewënscht Bestanddeeler aus enger Flëssegkeet, engem Gas oder engem Signal eraushëlt.",True,correct,"The gloss accurately defines a filter as a device or material that removes unwanted components from a liquid, gas, or signal."
+Filter,SUBST,real,,abstain,"Apparat oder Material, dat ongewënscht Deeler aus enger Flëssegkeet, engem Gas oder engem Signal eraushëlt.",True,correct,"The gloss accurately defines a filter as a device or material that removes unwanted components from a liquid, gas, or signal."
+Homeopathin,SUBST,real,,forced,"Fra, déi Krankheete mat alternativmedezinesche Mëttelen no dem Prinzip behandelt, datt Ähnleches duerch Ähnleches geheelt gëtt.",True,correct,The gloss accurately defines a female homeopath as a woman who treats illnesses using homeopathic alternative medicine based on the principle that like cures like.
+Homeopathin,SUBST,real,,abstain,"Weiblech Persoun, déi Krankheete mat alternativmedezinesche Mëttelen no dem Prinzip „Ähnleches mat Ähnlechem heelen“ behandelt.",True,correct,The gloss accurately defines a female homeopath as a woman who treats illnesses using homeopathic principles.
+Bounestaang,SUBST,real,,forced,"Laange Staf, un deem eng Kloterplanz festgemaach gëtt.",True,correct,"The gloss describes a long pole used to support a climbing plant, which accurately defines a beanstalk."
+Bounestaang,SUBST,real,,abstain,"Laang Stäip, un där eng Kloterplanz am Gaart oder um Feld eropwuessen kann.",True,correct,"The gloss describes a long pole that climbing plants, including beans, can grow up, which is a beanstalk."
+Obsessioun,SUBST,real,,forced,"Eng staark, dauernd gedanklech Beschäftegung mat enger Persoun, Saach oder Iddi, déi schwéier ze verdränge ass.",True,correct,"The gloss accurately defines an obsession as a strong, persistent preoccupation with a person, thing, or idea that is difficult to dismiss."
+Obsessioun,SUBST,real,,abstain,"Eng staark, dauernd gedanklech Beschäftegung mat enger Persoun, enger Saach oder enger Iddi, déi schwéier ze verdränge ass.",True,correct,"The gloss accurately defines an obsession as a strong, persistent preoccupation with a person, thing, or idea that is difficult to dismiss."
+Flemm,SUBST,real,,forced,"Mangel u Loscht oder Bereetschaft, eppes ze maachen; lidderegen Zoustand.",True,correct,"The gloss describes a lack of willingness or motivation to do something, which corresponds to the sense of “Flemm” as a bad mood or reluctance."
+Flemm,SUBST,real,,abstain,"Lidderegkeet an Onwëllen, eppes ze maachen oder sech unzestrengen.",True,incorrect,"The gloss defines laziness or unwillingness to make an effort, whereas “Flemm” means a bad mood."
+Schléch,SUBST,real,,forced,"Klenge, haarde Schlag mat der Hand oder engem Géigestand.",True,incorrect,"The gloss defines a small, hard blow, whereas the listed sense of “Schléch” is “to get on to.”"
+Schléch,SUBST,real,,abstain,UNKNOWN,False,,
+Sonnenhutt,SUBST,real,,forced,"Liichte Kappbedeckung mat breede Rand, déi virun der Sonn schützt.",True,correct,"The gloss describes a lightweight head covering with a wide brim that protects against the sun, which is a sun hat."
+Sonnenhutt,SUBST,real,,abstain,"Kappbedeckung mat breede Rand, déi virun der Sonn schützt.",True,correct,"The gloss describes a wide-brimmed head covering that protects against the sun, which is a sun hat."
+Adoptivkand,SUBST,real,,forced,"Kand, dat vun enger Persoun oder enger Koppel gesetzlech als eegent ugeholl gouf.",True,correct,The gloss accurately defines an adoptive child as a child legally accepted as one’s own by an individual or couple.
+Adoptivkand,SUBST,real,,abstain,"Kand, dat vun enger Persoun oder enger Koppel gesetzlech als eegent ugeholl gouf.",True,correct,The gloss accurately defines an adoptive child as a child legally accepted as one’s own by an individual or couple.
+Patriarchat,SUBST,real,,forced,"Gesellschaftsuerdnung, an där Männer déi meescht Muecht a Leedungspositiounen hunn.",True,correct,The gloss accurately defines patriarchy as a social order in which men hold most power and leadership positions.
+Patriarchat,SUBST,real,,abstain,"Gesellschaftsuerdnung, an där Männer déi meescht Muecht a Leedungspositiounen hunn.",True,correct,The gloss accurately defines patriarchy as a social order in which men hold most power and leadership positions.
+Reewaasser,SUBST,real,,forced,"Waasser, dat aus de Wolleken eroffält.",True,correct,"The gloss defines water that falls from clouds, which is rainwater."
+Reewaasser,SUBST,real,,abstain,"Waasser, dat aus de Wolleken eroffält.",True,correct,"The gloss defines water that falls from clouds, which is rainwater."
+Schlupp,SUBST,real,,forced,"Klengen Zuch vun enger Flëssegkeet, deen een drénkt.",True,correct,"The gloss defines a small amount of liquid taken in one drink, which corresponds to the sense “sip.”"
+Schlupp,SUBST,real,,abstain,"E klengen Zuch vun enger Flëssegkeet, deen een op eemol drénkt.",True,correct,"The gloss defines a small amount of liquid drunk at once, which is a sip."
+Aaschfuer,SUBST,real,,forced,"Gefier oder Kutsch, mat där Äschen oftransportéiert ginn.",True,incorrect,"The gloss defines a vehicle or cart for transporting ashes, whereas “Aaschfuer” in the LOD means a butt crack."
+Aaschfuer,SUBST,real,,abstain,"Gefier, dat benotzt gëtt, fir Äschen ofzetransportéieren.",True,incorrect,"The gloss describes a vehicle for transporting ashes, whereas “Aaschfuer” means the crack between the buttocks."
+Friteuse,SUBST,real,,forced,"Kichegeräit, an deem Liewensmëttel an heissem Ueleg oder Fett gebake ginn.",True,correct,The gloss accurately defines a deep-fat fryer as a kitchen appliance in which food is cooked in hot oil or fat.
+Friteuse,SUBST,real,,abstain,"Kichegerät, an deem Liewensmëttel an heissem Ueleg oder Fett frittéiert ginn.",True,correct,The gloss accurately defines a deep-fat fryer as a kitchen appliance in which food is fried in hot oil or fat.
+Vehemenz,SUBST,real,,forced,"Heftegkeet an energescht, stiermescht Duerchsetze vun enger Meenung oder Handlung.",True,correct,"The gloss accurately defines “Vehemenz” as vehemence: forceful, energetic, and impetuous insistence on an opinion or action."
+Vehemenz,SUBST,real,,abstain,"Heftegkeet an Intensitéit, mat där e Gefill oder eng Handlung ausgedréckt gëtt.",True,correct,The gloss accurately defines “Vehemenz” as the forceful intensity with which a feeling or action is expressed.
+Turlatäin,SUBST,real,,forced,"Klengt, liichtfankegt Fligerinstrument, dat sech dréint a beim Spillen oder als Spillsaach benotzt gëtt.",True,incorrect,"The gloss describes a small rotating flying toy or instrument, whereas “Turlatäin” means a barrel organ."
+Turlatäin,SUBST,real,,abstain,UNKNOWN,False,,
+Stanz,SUBST,real,,forced,"Geriicht, dat aus enger Mëschung vu Fleesch, Gromperen a Geméis besteet.",True,incorrect,"The gloss defines a meat, potato, and vegetable dish, whereas “Stanz” means a stanza."
+Stanz,SUBST,real,,abstain,"Apparat, mat deem een aus engem Material Forme oder Lächer erausschneit.",True,incorrect,"The gloss describes a punching or die-cutting device, whereas the listed Luxembourgish sense of “Stanz” is a stanza."
+befen,VRB,nonce,beafen,forced,mat engem Fuedem oder Seel festbannen,True,,
+befen,VRB,nonce,beafen,abstain,UNKNOWN,False,,
+belen,VRB,nonce,beilen,forced,"Mat haarder, kuerzer Stëmm wéi en Hond jäizen.",True,,
+belen,VRB,nonce,beilen,abstain,"Mat haarder, kuerzer Stëmm wéi en Hond jäizen.",True,,
+beren,VRB,nonce,bueren,forced,mat engem Déier Nowuess op d’Welt bréngen,True,,
+beren,VRB,nonce,bueren,abstain,UNKNOWN,False,,
+bewälten,VRB,nonce,bewältegen,forced,Eng schwéier Aufgab oder Situatioun erfollegräich meeschteren.,True,,
+bewälten,VRB,nonce,bewältegen,abstain,Eng schwiereg Aufgab oder Situatioun erfollegräich meeschteren.,True,,
+eropsen,VRB,nonce,rosen,forced,No uewen drécken oder hiewen.,True,,
+eropsen,VRB,nonce,rosen,abstain,No uewen hiewen oder zéien.,True,,
+examinn,VRB,nonce,exmann,forced,Eppes genee ënnersichen oder iwwerpréiwen.,True,,
+examinn,VRB,nonce,exmann,abstain,Eppes genee ënnersichen oder iwwerpréiwen.,True,,
+exhummen,VRB,nonce,rhummen,forced,E verstuerwene Kierper aus dem Buedem huelen.,True,,
+exhummen,VRB,nonce,rhummen,abstain,E Läich aus dem Graf huelen.,True,,
+fieden,VRB,nonce,frieden,forced,Mat engem dënne Fuedem oder Seel duerch eppes zéien.,True,,
+fieden,VRB,nonce,frieden,abstain,Mat engem Fuedem oder Seel zesummebannen oder duerch eppes zéien.,True,,
+féckdoen,VRB,nonce,déckdoen,forced,Eng sexuell Handlung mat enger Persoun ausféieren.,True,,
+féckdoen,VRB,nonce,déckdoen,abstain,UNKNOWN,False,,
+heeken,VRB,nonce,scheeken,forced,Mat engem Hoken oder enger Kromm un eppes festhalen oder eppes un sech zéien.,True,,
+heeken,VRB,nonce,scheeken,abstain,Mat enger Hekel noléisseg oder lues schaffen.,True,,
+insen,VRB,nonce,ningsen,forced,"an e Gefaass oder an e Raum eppes eraginn, fir en ze fëllen",True,,
+insen,VRB,nonce,ningsen,abstain,UNKNOWN,False,,
+koopelen,VRB,nonce,kropelen,forced,zwou Saachen oder Persounen matenee verbannen oder zesummebréngen,True,,
+koopelen,VRB,nonce,kropelen,abstain,Zwee Deeler matenee verbannen oder zesummesetzen.,True,,
+melen,VRB,nonce,muelen,forced,Eng Informatioun oder eng Noriicht un eng zoustänneg Persoun oder Stell weiderginn.,True,,
+melen,VRB,nonce,muelen,abstain,Eng Informatioun oder eng Noriicht un eng zoustänneg Persoun oder Stell weiderginn.,True,,
+moschnen,VRB,nonce,moscheeën,forced,Mat de Zänn lues a kräfteg op eppes haart bäissen.,True,,
+moschnen,VRB,nonce,moscheeën,abstain,UNKNOWN,False,,
+noréien,VRB,nonce,nozéien,forced,No eppes oder een an eng bestëmmte Reiefolleg setzen.,True,,
+noréien,VRB,nonce,nozéien,abstain,UNKNOWN,False,,
+opsen,VRB,nonce,opsoen,forced,Eppes op eng méi héich Plaz hiewen oder no uewen drécken.,True,,
+opsen,VRB,nonce,opsoen,abstain,UNKNOWN,False,,
+peileenen,VRB,nonce,chileenen,forced,Mat grousser Ustrengung a Gedold un eppes schaffen.,True,,
+peileenen,VRB,nonce,chileenen,abstain,UNKNOWN,False,,
+quelen,VRB,nonce,quellen,forced,"Jiddereen duerch Péng, Suergen oder schlecht Behandlung staark leiden doen.",True,,
+quelen,VRB,nonce,quellen,abstain,Jiddereen oder eppes staark leiden doen oder mat Péng a Leed belaaschten.,True,,
+ripsen,VRB,nonce,tripsen,forced,"E klengen, kuerzen Toun aus dem Mond maachen, wann Loft aus dem Mo eropkënnt.",True,,
+ripsen,VRB,nonce,tripsen,abstain,"E klengen, kuerzen Toun aus dem Mo maachen, wann Loft eropkënnt.",True,,
+sammen,VRB,nonce,spammen,forced,Mëllech aus der Broscht zéien.,True,,
+sammen,VRB,nonce,spammen,abstain,UNKNOWN,False,,
+schen,VRB,nonce,äschen,forced,"Eppes fräiwëlleg un eng Persoun ginn, ouni eng Géigeleeschtung ze erwaarden.",True,,
+schen,VRB,nonce,äschen,abstain,Eppes als Kaddo ginn.,True,,
+schwänen,VRB,nonce,schwänzen,forced,sech mat enger flotter oder wichteger Saach brësten,True,,
+schwänen,VRB,nonce,schwänzen,abstain,UNKNOWN,False,,
+straiben,VRB,nonce,strizen,forced,Sech widersetzen oder net nokommen.,True,,
+straiben,VRB,nonce,strizen,abstain,UNKNOWN,False,,
+undréchnapen,VRB,nonce,undréchnen,forced,Eppes mat de Fanger oder Zänn fest paken an e Stéck dovun ewechhuelen.,True,,
+undréchnapen,VRB,nonce,undréchnen,abstain,Eppes mat de Fanger oder Zänn fest paken an ewechhuelen.,True,,
+virlieden,VRB,nonce,virliewen,forced,Eppes als Begrënnung oder Entschëllegung uginn.,True,,
+virlieden,VRB,nonce,virliewen,abstain,Eppes als Grond oder Erklärung uginn.,True,,
+zerkelen,VRB,nonce,zierkelen,forced,"Lues a mat klengen, kreesfërmege Beweegunge schaffen oder sech beweegen.",True,,
+zerkelen,VRB,nonce,zierkelen,abstain,UNKNOWN,False,,
+zeréchen,VRB,nonce,zechen,forced,eng Uebst oder e Geméis mat engem Raspel a kleng Stécker maachen,True,,
+zeréchen,VRB,nonce,zechen,abstain,UNKNOWN,False,,
+zesueren,VRB,nonce,zensuren,forced,mat grousser Ustrengung a Péng eppes maachen,True,,
+zesueren,VRB,nonce,zensuren,abstain,Eppes fest zoumaachen oder zoubannen.,True,,
+zousen,VRB,nonce,zousoen,forced,eng Ausso oder eng Meenung zu eppes dobäiginn,True,,
+zousen,VRB,nonce,zousoen,abstain,Eppes dobäiginn oder derbäisetzen.,True,,
+zouwuerstren,VRB,nonce,zouwuessen,forced,Mat Kraaft an eng Richtung drécken oder zwéngen.,True,,
+zouwuerstren,VRB,nonce,zouwuessen,abstain,UNKNOWN,False,,
+areien,VRB,real,,forced,an eng Rei oder Uerdnung bréngen; noeneen opstellen,True,correct,"The gloss means to arrange or line up in a row/order, which accurately describes the sense “to get into lane.”"
+areien,VRB,real,,abstain,Eppes an eng Rei oder Uerdnung setzen.,True,correct,"The gloss means “to put something into a row or order,” which accurately describes the sense of areien, ‘to get into lane.’"
+schiffen,VRB,real,,forced,Mat engem Schëff iwwer Waasser fueren.,True,incorrect,"The gloss means to travel over water by ship, whereas schiffen in the LOD means to pee or to rain heavily."
+schiffen,VRB,real,,abstain,Mat engem Schëff iwwer Waasser fueren.,True,incorrect,"The gloss means to travel over water by ship, whereas schiffen in the LOD means to pee or to rain heavily."
+steeën,VRB,real,,forced,Op de Féiss an enger oprechter Positioun sinn.,True,incorrect,"The gloss means “to be standing upright on one’s feet,” whereas steeën here means to bid on or buy something at an auction."
+steeën,VRB,real,,abstain,Op de Féiss an enger oprechter Positioun sinn.,True,incorrect,"The gloss means “to be standing upright on one’s feet,” whereas steeën here means to bid on or buy something at an auction."
+viséieren,VRB,real,,forced,Eng offiziell Geneemegung oder Bestätegung op engem Dokument ubrennen.,True,incorrect,"The gloss describes endorsing or stamping a document with official approval, whereas the listed sense of “viséieren” is “to target.”"
+viséieren,VRB,real,,abstain,Eng offiziell Geneemegung oder Bestätegung op engem Dokument ubroen.,True,incorrect,"The gloss describes endorsing or officially approving a document, whereas the listed sense of “viséieren” is “to target.”"
+virstrecken,VRB,real,,forced,"Suen oder aner Mëttel am Viraus bezuelen, fir se spéider zeréckzekréien.",True,correct,The gloss accurately defines virstrecken as paying or providing money or other means in advance with the expectation of later reimbursement.
+virstrecken,VRB,real,,abstain,E Betrag am Viraus bezuelen oder zur Verfügung stellen.,True,correct,The gloss accurately defines virstrecken in the sense of advancing money by paying or providing an amount in advance.
+rächen,VRB,real,,forced,eng erlitten Ongerechtegkeet duerch eng Géigenaktioun vergëllen,True,correct,"The gloss means to repay a suffered injustice through a counteraction, which accurately defines the sense “to avenge.”"
+rächen,VRB,real,,abstain,Eng Ongerechtegkeet oder Beleidegung duerch eng schiedlech Géigenaktioun vergëllen.,True,correct,"The gloss defines retaliating for an injustice or insult through a harmful counteraction, which is the sense “to avenge.”"
+rekrutéieren,VRB,real,,forced,"Nei Leit auswielen an astellen, fir eng Aufgab oder eng Organisatioun ze verstäerken.",True,correct,The gloss accurately defines “rekrutéieren” as selecting and hiring new people to strengthen an organization or carry out a task.
+rekrutéieren,VRB,real,,abstain,"Nei Leit auswielen an astellen, fir eng Aufgab oder eng Organisatioun ze verstäerken.",True,correct,The gloss accurately defines “rekrutéieren” as selecting and hiring new people to strengthen an organization or carry out a task.
+bekommen,VRB,real,,forced,kréien; eppes als Resultat oder Kaddo erhalen,True,incorrect,"The gloss means “to receive/get something as a result or gift,” whereas the listed sense of “bekommen” is “to agree with” or “to suit/be good for.”"
+bekommen,VRB,real,,abstain,Eppes kréien oder als Resultat erhalen.,True,incorrect,"The gloss means “to receive or obtain something as a result,” whereas the listed sense of “bekommen” is “to agree with/to be good for.”"
+himmelen,VRB,real,,forced,an den Himmel ophiewen; stierwen,True,incorrect,"The gloss means to lift up to heaven or to die, whereas himmelen in the listed sense means to bust or break."
+himmelen,VRB,real,,abstain,An den Himmel ophiewen oder als ganz besonnesch luewen.,True,incorrect,"The gloss means “to exalt to heaven or praise as very special,” whereas the listed sense of “himmelen” is “to bust/break.”"
+ofstreiden,VRB,real,,forced,"Net zouginn, datt eppes wouer ass oder geschitt ass.",True,correct,"The gloss means not admitting that something is true or happened, which accurately defines to deny."
+ofstreiden,VRB,real,,abstain,"Net zouginn, datt eppes wouer ass oder geschitt ass.",True,correct,"The gloss means not admitting that something is true or happened, which accurately defines to deny."
+akrämpen,VRB,real,,forced,Mat Kraaft ustrengen oder sech intensiv beméien.,True,incorrect,"The gloss means to exert oneself or make an intense effort, whereas “akrämpen” means to hook or to link arms with."
+akrämpen,VRB,real,,abstain,UNKNOWN,False,,
+iwwerpechen,VRB,real,,forced,Ze vill Pech oder eng kleeweg Substanz op eppes maachen.,True,incorrect,"The gloss means applying too much glue or a sticky substance, whereas ""iwwerpechen"" means to paste or glue something over something else."
+iwwerpechen,VRB,real,,abstain,UNKNOWN,False,,
+späizen,VRB,real,,forced,Iessen oder Gedrénks aus dem Mond erausdrécken.,True,correct,The gloss accurately defines the sense of “späizen” meaning to spit out food or drink from the mouth.
+späizen,VRB,real,,abstain,Iessen oder Gedrénks aus dem Mond erausginn.,True,correct,"The gloss accurately defines the act of spitting out food or drink from the mouth, which is a real sense of “späizen.”"
+verzéien,VRB,real,,forced,Eppes oder een net méi rosen huelen an op eng Strof verzichten.,True,incorrect,"The gloss means “to forgive” (not to remain angry and to forgo punishment), which is not among the listed senses of “verzéien” (to contort, become distorted, or withdraw)."
+verzéien,VRB,real,,abstain,Engem seng Schold oder säi Feelverhalen net méi nogoen.,True,incorrect,"The gloss means to forgive someone’s guilt or misconduct, whereas the listed senses of “verzéien” are to contort, become distorted, or withdraw."
+zoppen,VRB,real,,forced,Flëssegkeet oder Iessen mat engem Läffel ophuelen an drénken oder iessen.,True,incorrect,"The gloss describes scooping up and consuming liquid or food with a spoon, whereas zoppen means “to nick.”"
+zoppen,VRB,real,,abstain,Iessen oder Gedrénks mat engem Läffel ophuelen an an de Mond féieren.,True,incorrect,"The gloss describes eating or drinking with a spoon, whereas “zoppen” means to nick."
+eraklammen,VRB,real,,forced,No uewen oder eran op eng méi héich Plaz klammen.,True,correct,"The gloss describes climbing upward or into a higher place, which matches the sense to climb in."
+eraklammen,VRB,real,,abstain,No uewen oder eran duerch Klammen erreechen.,True,correct,"The gloss defines reaching upward or inward by climbing, which matches the sense to climb in."
+ëmbréngen,VRB,real,,forced,Jiddereen d’Liewe huelen; ëmbruecht maachen.,True,correct,"The gloss defines taking someone’s life, which accurately matches the sense to kill."
+ëmbréngen,VRB,real,,abstain,Eng Persoun oder en Déier absichtlech doutmaachen.,True,correct,"The gloss accurately defines ëmbréngen in its sense of deliberately causing a person or animal to die, i.e. to kill."
+nokrauchen,VRB,real,,forced,No ustrengender Aarbecht oder enger schwéierer Situatioun lues a midd virukommen.,True,incorrect,"The gloss describes making slow, tired progress after exertion or hardship, whereas “nokrauchen” means “to crawl after” someone or something."
+nokrauchen,VRB,real,,abstain,"Sech lues a mat Ustrengung op eng Plaz beweegen, besonnesch op allen Véier.",True,correct,"The gloss describes moving slowly and laboriously on all fours, which accurately captures the sense “to crawl after.”"
+eropdrécken,VRB,real,,forced,Mat Drock no uewen oder op eng méi héich Plaz beweegen.,True,correct,"The gloss means to move something upward or to a higher place by applying pressure, accurately defining the sense “to push up.”"
+eropdrécken,VRB,real,,abstain,Mat Drock no uewen oder op eng méi héich Plaz beweegen.,True,correct,"The gloss means to move something upward or to a higher place by applying pressure, accurately defining the sense “to push up.”"
+iwwerliesen,VRB,real,,forced,"E geschriwwenen Text liesen, ouni all Detail genee ze beuechten.",True,correct,"The gloss describes reading through a written text without attending closely to every detail, which corresponds to rereading/proofreading in the relevant sense."
+iwwerliesen,VRB,real,,abstain,"En Text liesen, ouni e ganz genee ze kontrolléieren.",True,incorrect,"The gloss means reading a text without checking it very carefully, whereas iwwerliesen means rereading or proofreading a text."
+guergelen,VRB,real,,forced,"Flëssegkeet am Hals beweegen, fir en Toun ze maachen oder de Mond ze spullen.",True,correct,"The gloss accurately defines guergelen as moving liquid in the throat to make a sound or rinse the mouth, i.e. to gargle."
+guergelen,VRB,real,,abstain,"Mat enger Flëssegkeet am Hals spülen, ouni se erofzeschlécken.",True,correct,The gloss accurately defines guergelen as rinsing or gargling the throat with a liquid without swallowing it.
+ofwäschen,VRB,real,,forced,Eppes mat Waasser an engem Botzmëttel propper maachen.,True,correct,The gloss accurately defines ofwäschen as cleaning something with water and a cleaning agent.
+ofwäschen,VRB,real,,abstain,Eppes mat Waasser an engem Botzmëttel propper maachen.,True,correct,The gloss accurately defines ofwäschen as cleaning something with water and a cleaning agent.
+eroprëtschen,VRB,real,,forced,Mat engem Rëtsch oder séier no uewen oder op eng Plaz kommen.,True,correct,"The gloss describes moving upward or into a place by crawling, sliding, or shifting, matching the attested senses of eroprëtschen."
+eroprëtschen,VRB,real,,abstain,Mat engem Ruck no uewen oder op eng Plaz klammen.,True,correct,"The gloss describes moving or climbing upward, which matches the senses to crawl up or slide up."
+ewechiessen,VRB,real,,forced,Eppes mat engem Schoss treffen an dobäi ëmbréngen.,True,incorrect,"The gloss means “to hit something with a shot and thereby kill it,” whereas ewechiessen means “to eat up.”"
+ewechiessen,VRB,real,,abstain,UNKNOWN,False,,
+verleeden,VRB,real,,forced,"Een dozou bréngen, eppes ze maachen, wat en eigentlech net wollt.",True,correct,The gloss accurately defines verleeden as inducing or tempting someone to do something they did not originally want to do.
+verleeden,VRB,real,,abstain,"Een dozou bréngen, eppes ze maachen, wat net gutt oder net richteg ass.",True,correct,The gloss accurately defines verleeden as inducing or tempting someone to do something bad or wrong.
+handelen,VRB,real,,forced,Eng bestëmmten Aktioun maachen oder sech op eng gewëssen Aart behuelen.,True,correct,"The gloss means “to perform a particular action or behave in a certain way,” which accurately defines handelen in the sense “to act.”"
+handelen,VRB,real,,abstain,Eppes maachen oder sech mat engem Thema beschäftegen.,True,correct,"The gloss means “to do something or to deal with a topic,” accurately covering the senses ‘to act’ and ‘to deal with.’"
+liichten,VRB,real,,forced,Méi hell maachen oder ginn.,True,correct,"The gloss means “to make or become brighter,” which accurately covers liichten in the sense of shining or illuminating."
+liichten,VRB,real,,abstain,Méi hell maachen oder ginn.,True,correct,"The gloss means “to make or become brighter,” which accurately covers liichten in the sense of shining or illuminating."
+iergoen,VRB,real,,forced,sech op eppes konzentréieren an et genee ënnersichen,True,incorrect,"The gloss means “to concentrate on something and examine it closely,” whereas iergoen means “to get lost” or lose one’s bearings."
+iergoen,VRB,real,,abstain,virugoen; sech no vir beweegen,True,incorrect,"The gloss means “to go forward; to move forward,” whereas iergoen means “to get lost” or lose one’s bearings."
+anäscheren,VRB,real,,forced,Mat Äsche bedecken oder bestreeën.,True,incorrect,"The gloss means to cover or sprinkle with ashes, whereas anäscheren means to cremate."
+anäscheren,VRB,real,,abstain,Mat Äsche bedecken oder bestreeën.,True,incorrect,"The gloss means to cover or sprinkle with ashes, whereas anäscheren means to cremate."
+verdoen,VRB,real,,forced,Eppes falsch maachen oder duerch Onuecht verléieren.,True,correct,The gloss accurately defines verdoen as making a mistake or losing something through carelessness.
+verdoen,VRB,real,,abstain,Eppes duerch Onopmierksamkeet oder falsch Ëmgang verléieren oder futti maachen.,True,incorrect,"The gloss means to lose or damage something through carelessness or improper handling, whereas verdoen means to make a mistake."
+antabléng,ADJ,nonce,enthalung,forced,"hell, stralend a vu Liicht erfëllt",True,,
+antabléng,ADJ,nonce,enthalung,abstain,UNKNOWN,False,,
+besch,ADJ,nonce,besuch,forced,ouni Hoer oder mat ganz wéineg Hoer um Kapp,True,,
+besch,ADJ,nonce,besuch,abstain,"mat Hoer bedeckt, déi eng hellbrong bis gielzeg Faarf hunn",True,,
+choulen,ADJ,nonce,schoulen,forced,"ganz kal, besonnesch duerch Wand oder Wieder",True,,
+choulen,ADJ,nonce,schoulen,abstain,UNKNOWN,False,,
+daulen,ADJ,nonce,maulen,forced,"liddereg, faul a wéineg bereet, sech unzestrengen",True,,
+daulen,ADJ,nonce,maulen,abstain,UNKNOWN,False,,
+eepstlech,ADJ,nonce,peepstlech,forced,"ganz eescht, feierlech a mat grousser Wichtegkeet verbonnen",True,,
+eepstlech,ADJ,nonce,peepstlech,abstain,"ganz déif, wäit ënnen oder am banneschte Beräich leien",True,,
+enchaesch,ADJ,nonce,mechanesch,forced,Vun enger Äschefaarf; gro a bleech.,True,,
+enchaesch,ADJ,nonce,mechanesch,abstain,UNKNOWN,False,,
+gebiert,ADJ,nonce,gebiergt,forced,"vun Natur aus zu enger bestëmmter Persoun, Plaz oder Grupp gehéierend",True,,
+gebiert,ADJ,nonce,gebiergt,abstain,"vun der Gebuert un zu enger Famill, engem Land oder enger Plaz gehéierend",True,,
+genang,ADJ,nonce,gesang,forced,ganz präzis a mat grousser Opmierksamkeet op kleng Detailer gemaach oder ausgedréckt,True,,
+genang,ADJ,nonce,gesang,abstain,"Ganz genee a präzis, ouni Ofwäichungen.",True,,
+gerou,ADJ,nonce,gerout,forced,"roueg, entspaant an ouni Opreegung",True,,
+gerou,ADJ,nonce,gerout,abstain,UNKNOWN,False,,
+gënsch,ADJ,nonce,wënsch,forced,"frëndlech, hëllefsbereet a mat guddem Wëllen géintiwwer aneren",True,,
+gënsch,ADJ,nonce,wënsch,abstain,"frëndlech, hëllefsbereet a mat guddem Wëllen gegenüber aneren",True,,
+integ,ADJ,nonce,inte,forced,"éierlech, onbestechlech a mat staarke moralesche Grondsätz",True,,
+integ,ADJ,nonce,inte,abstain,"éierlech, onbestechlech a mat staarke moralesche Grondsätz",True,,
+jeeweiweg,ADJ,nonce,jeeweileg,forced,all eenzelnen an der betreffender Reiefolleg oder Situatioun,True,,
+jeeweiweg,ADJ,nonce,jeeweileg,abstain,"all eenzelnen, deen zu enger bestëmmter Persoun oder Saach gehéiert",True,,
+kridd,ADJ,nonce,ridd,forced,liicht reizbar a séier rosen,True,,
+kridd,ADJ,nonce,ridd,abstain,UNKNOWN,False,,
+libeg,ADJ,nonce,liben,forced,"gären bereet, eppes ze maachen oder unzehuelen",True,,
+libeg,ADJ,nonce,liben,abstain,UNKNOWN,False,,
+onerfänglech,ADJ,nonce,verfänglech,forced,Net einfach ze verstoen oder ze begräifen.,True,,
+onerfänglech,ADJ,nonce,verfänglech,abstain,net einfach ze verstoen oder ze begräifen,True,,
+opwändlech,ADJ,nonce,opwändeg,forced,"vill Zäit, Aarbecht oder Sue verlaangend",True,,
+opwändlech,ADJ,nonce,opwändeg,abstain,"vill Zäit, Suen oder Effort erfuerderend",True,,
+schäfteg,ADJ,nonce,beschäfteg,forced,vill Aarbecht hunn; beschäftegt sinn,True,,
+schäfteg,ADJ,nonce,beschäfteg,abstain,vill Aarbecht hunn; beschäftegt sinn,True,,
+spiribbi,ADJ,nonce,aspirin,forced,"Kleng, dënn a schmächteg gebaut.",True,,
+spiribbi,ADJ,nonce,aspirin,abstain,UNKNOWN,False,,
+ugeschëpft,ADJ,nonce,geschëppt,forced,"mat Iessen oder Gedrénks gefëllt, bis näischt méi dra passt",True,,
+ugeschëpft,ADJ,nonce,geschëppt,abstain,mat Iessen oder Gedrénks gefëllt,True,,
+wäerzt,ADJ,nonce,wäert,forced,"schaarf a staark am Goût, besonnesch bei Gewierzer oder Moschter",True,,
+wäerzt,ADJ,nonce,wäert,abstain,UNKNOWN,False,,
+natierlech,ADJ,real,,forced,"Esou, wéi et an der Natur virkënnt oder ouni kënschtlech Aflëss entsteet.",True,correct,"The gloss defines “natierlech” as occurring in nature or arising without artificial influence, matching the sense ‘natural’ as opposed to artificial."
+natierlech,ADJ,real,,abstain,vun der Natur hierkommend; net kënschtlech oder gemaach,True,correct,"The gloss means “coming from nature; not artificial or made,” which accurately defines the sense of natierlech meaning natural rather than artificial."
+prominent,ADJ,real,,forced,"besonnesch opfälleg, wichteg oder bekannt; däitlech ervirstiechend",True,correct,"The gloss accurately defines “prominent” as especially noticeable, important, well-known, or clearly standing out."
+prominent,ADJ,real,,abstain,"besonnesch opfälleg, wichteg oder bekannt",True,correct,"The gloss accurately defines “prominent” as especially noticeable, important, or well-known."
+berufflech,ADJ,real,,forced,Am Zesummenhang mat enger Aarbecht oder engem Beruff stoend.,True,correct,"The gloss accurately defines berufflech as relating to work or an occupation, i.e. professional."
+berufflech,ADJ,real,,abstain,Am Zesummenhang mat enger Aarbecht oder engem Beruff stoend.,True,correct,"The gloss accurately defines berufflech as relating to work or an occupation, i.e. professional."
+zukünfteg,ADJ,real,,forced,"an der Zäit, déi nach kënnt oder eréischt geschéie wäert",True,correct,"The gloss describes something belonging to or occurring in the time yet to come, which accurately defines “zukünfteg” (“future”)."
+zukünfteg,ADJ,real,,abstain,"an der Zäit, déi nach kënnt, leien oder geschéien",True,correct,"The gloss means “lying or happening in the time yet to come,” which accurately defines zukünfteg (“future”)."
+vegan,ADJ,real,,forced,Dee keng Déiereprodukter ësst oder benotzt.,True,correct,The gloss correctly defines “vegan” as someone who neither eats nor uses animal products.
+vegan,ADJ,real,,abstain,ouni Déiereprodukter oder aner Déierebestanddeeler ze benotzen oder ze konsuméieren,True,correct,The gloss accurately defines “vegan” as involving no use or consumption of animal products or other animal-derived components.
+onbewosst,ADJ,real,,forced,Net bewosst oder net mat Absicht geschitt.,True,correct,"The gloss means “not conscious or not done intentionally,” which accurately defines the sense “unconscious/unintentional.”"
+onbewosst,ADJ,real,,abstain,Net bewosst oder net mat Absicht geschitt.,True,correct,"The gloss means “not conscious or not done intentionally,” which accurately defines the sense “unconscious/unintentional.”"
+periodesch,ADJ,real,,forced,A reegelméissegen Zäitofstänn ëmmer erëm optriedend.,True,correct,"The gloss accurately defines “periodesch” as occurring repeatedly at regular intervals, i.e. periodical."
+periodesch,ADJ,real,,abstain,A reegelméissegen Zäitofstänn ëmmer erëm optriedend.,True,correct,"The gloss accurately defines “periodesch” as occurring repeatedly at regular intervals, i.e. periodical."
+berüümt,ADJ,real,,forced,vun enger grousser Zuel vu Leit gutt bekannt an unerkannt,True,correct,"The gloss describes someone or something widely known and recognized by many people, which accurately defines “berüümt” in the sense of “famous.”"
+berüümt,ADJ,real,,abstain,bei ville Leit bekannt an héich geschat,True,correct,"The gloss means known and highly esteemed by many people, which accurately defines famous."
+patriotesch,ADJ,real,,forced,"Duerch staark Léift, Verbondenheet a Loyalitéit zum eegene Land geprägt.",True,correct,"The gloss accurately defines “patriotesch” as characterized by strong love, attachment, and loyalty to one’s own country."
+patriotesch,ADJ,real,,abstain,vum staarke Gefill vu Verbondenheet mam eegene Land a sengem Vollek gepräägt,True,correct,The gloss accurately defines “patriotesch” as characterized by a strong feeling of attachment to one’s own country and people.
+bedrot,ADJ,real,,forced,"traureg, vu Leed oder Ongléck gezeechent",True,incorrect,"The gloss means “sad, marked by suffering or misfortune,” whereas bedrot means “at risk” in the listed sense."
+bedrot,ADJ,real,,abstain,mat enger Gefor oder engem Nodeel konfrontéiert,True,correct,"The gloss means “faced with a danger or disadvantage,” which accurately defines the sense “at risk.”"
+méiglech,ADJ,real,,forced,Dat ka geschéien oder gemaach ginn.,True,correct,"The gloss means that something can happen or be done, which accurately defines méiglech in the sense possible."
+méiglech,ADJ,real,,abstain,Dat ka geschéien oder gemaach ginn.,True,correct,"The gloss means that something can happen or be done, which accurately defines méiglech in the sense possible."
+mouerzeg,ADJ,real,,forced,"ganz midd, erschöpft a bal net méi fäeg, eppes ze maachen",True,correct,"The gloss accurately defines “mouerzeg” as extremely tired or exhausted, almost unable to do anything."
+mouerzeg,ADJ,real,,abstain,"ganz midd a schwaach, ouni vill Kraaft",True,correct,"The gloss accurately defines “mouerzeg” as being very tired, weak, and lacking strength."
+weech,ADJ,real,,forced,Net haart; liicht ze drécken oder ze béien.,True,incorrect,"The gloss means soft or pliable, whereas weech in the listed sense means sick."
+weech,ADJ,real,,abstain,Net haart; liicht nozeginn oder ze béien.,True,incorrect,"The gloss means “not hard; easily yielding or bendable,” i.e. soft/flexible, whereas the listed sense of “weech” is “sick.”"
+flexibel,ADJ,real,,forced,"Fäeg, sech einfach un nei Ëmstänn oder verschidde Besoinen unzepassen.",True,correct,"The gloss defines the adaptable sense of “flexibel,” meaning able to adjust easily to new circumstances or different needs."
+flexibel,ADJ,real,,abstain,"Fäeg, sech einfach un nei Ëmstänn oder verschidde Besoinen unzepassen.",True,correct,"The gloss defines the adaptable sense of “flexibel,” meaning able to adjust easily to new circumstances or different needs."
+lëschteg,ADJ,real,,forced,"Amusant, frëndlech a voller Freed.",True,correct,"The gloss describes someone or something cheerful, pleasant, and full of joy, matching the adjective sense “cheerful.”"
+lëschteg,ADJ,real,,abstain,"voll Freed, Humor a gudder Laun; amusant an ënnerhalend",True,correct,"The gloss describes someone or something cheerful, humorous, amusing, and entertaining, which matches the sense “cheerful.”"
+sexistesch,ADJ,real,,forced,Déi Geschlechter op eng ongerecht oder ofwäertend Aart a Weis ënnerscheedend behandelt.,True,correct,The gloss accurately defines “sexistesch” as treating genders differently in an unfair or derogatory way.
+sexistesch,ADJ,real,,abstain,Fraen oder Männer wéinst hirem Geschlecht benodeelegend oder ofwäertend behandeltend,True,correct,"The gloss describes treating women or men disadvantageously or disparagingly because of their sex, which accurately defines “sexistesch” (“sexist”)."
+widderwëlleg,ADJ,real,,forced,"Onangeneem, lästeg oder Ekel ervirruﬀend.",True,incorrect,"The gloss means unpleasant, annoying, or disgusting, whereas widderwëlleg means reluctant."
+widderwëlleg,ADJ,real,,abstain,Onangeneem a géint de Wëllen.,True,correct,"The gloss describes being unwilling or against one’s will, which matches the sense reluctant."
+mëtschgieweg,ADJ,real,,forced,"Gären bereet, anerer mat Suen oder Saachen ze ënnerstëtzen.",True,correct,"The gloss describes someone willing to support others with money or possessions, which accurately defines “generous.”"
+mëtschgieweg,ADJ,real,,abstain,UNKNOWN,False,,
+passend,ADJ,real,,forced,"Gëeegent fir eng bestëmmte Situatioun, Persoun oder Zweck.",True,correct,"The gloss means “suitable for a particular situation, person, or purpose,” which accurately defines the ‘suitable’ sense of passend."
+passend,ADJ,real,,abstain,"Gëeegent fir eng bestëmmte Situatioun, Persoun oder Zweck.",True,correct,"The gloss means “suitable for a particular situation, person, or purpose,” which accurately defines the ‘suitable’ sense of passend."
+spirituell,ADJ,real,,forced,op de Geescht an op bannenzegt Erliewen bezunn; net materiell oder kierperlech,True,correct,The gloss accurately defines the “spiritual” sense of spirituell as relating to the mind or inner experience rather than to material or physical things.
+spirituell,ADJ,real,,abstain,op de Geescht an op bannenzegt Erliewen ausgeriicht,True,correct,"The gloss describes being oriented toward the mind and inner experience, which accurately defines the spiritual sense of spirituell."

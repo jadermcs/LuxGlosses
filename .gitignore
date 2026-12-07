@@ -171,3 +171,8 @@ cython_debug/
 .pypirc
 
 .DS_Store
+# Cached LLM API responses
+cache/
+
+# Run logs
+logs/

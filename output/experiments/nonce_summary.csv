@@ -1,0 +1,5 @@
+type,condition,n,gives_definition,correct_if_defined
+nonce,abstain,100,0.46,
+nonce,forced,100,1.0,
+real,abstain,100,0.93,0.806
+real,forced,100,1.0,0.76

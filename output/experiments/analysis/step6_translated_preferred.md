@@ -1,0 +1,95 @@
+# Pairs where the translated gloss is preferred (93)
+
+- **stiechen** (to sting [to wound with a sting]): The translated gloss is more precise for stinging with a sting or stinger, while the zero-shot gloss could also suggest stabbing or piercing with any pointed object.
+- **zweiwelhaft** (doubtful): The translated gloss directly and exclusively conveys the intended 'doubtful' sense, while the zero-shot gloss conflates it with the word's other sense.
+- **Giischtjen** (warder): The translated gloss accurately captures the prison-warder sense, while the zero-shot gloss improperly broadens it to general guarding duties.
+- **Läufer** (runner [rug]): The translated gloss is preferred because it states the core meaning directly without adding usage-specific placement details.
+- **Cheemikerin** ((female) chemist [scientist]): The translated gloss is more direct and general, while the zero-shot gloss is a more detailed activity-based description that may not cover every chemist's role equally well.
+- **geheien** (to throw away): The translated gloss clearly and directly conveys the intended sense of throwing away, whereas the zero-shot gloss is restricted and partly unclear.
+- **rau** (rough): The translated gloss conveys the intended figurative sense of rau for an uncouth or boorish person, while the zero-shot gloss gives a different physical sense.
+- **Geschäftsmann** (shopkeeper): The translated gloss captures the shopkeeper sense without unnecessarily restricting it by gender.
+- **Schifuerer** (skier): The translated gloss is more direct and general, while the zero-shot gloss is a more elaborate description that may not cover every form of skiing equally naturally.
+- **propagéieren** (to spread): The translated gloss directly conveys the intended sense of something spreading, while the zero-shot gloss describes a different, more active meaning.
+- **explizéieren** (to explain): The translated gloss is concise and directly captures the general meaning without adding a potentially restrictive method of explanation.
+- **Mask** (mask [for protection]): The translated gloss more directly and generally captures the protective-mask sense without adding examples of particular hazards.
+- **identifizéieren** (to identify [to establish, to recognize]): The translated gloss is more precise and idiomatic for identification, while the zero-shot gloss is slightly less clear because it treats a circumstance as something that can be identified.
+- **ëmstrukturéieren** (to restructure): The translated gloss more directly captures the general meaning without adding a purpose of improvement or limiting the typical kinds of objects involved.
+- **Diffusioun** (spreading): The translated gloss is more general and concise, while the zero-shot gloss adds usage-specific examples that are not necessary to define the sense.
+- **Martinni** (whip [to punish children]): The translated gloss is preferable because it directly identifies the object as a whip without unnecessarily restricting it to children or specifying its physical form.
+- **Kierzung** (cut): The translated gloss accurately defines Kierzung as a reduction, while the zero-shot gloss gives an inapplicable physical sense of the English translation 'cut'.
+- **Betrib** (activity): The translated gloss at least points to the intended activity sense, while the zero-shot gloss instead defines a different business-operation sense.
+- **Fixfeieschkëscht** (matchbox): The translated gloss is more direct and accurately identifies a matchbox without adding the potentially restrictive characterization of matches as fire-starting sticks.
+- **Pente** (slope [hillside]): The translated gloss is more concise and directly captures both the general inclined-surface meaning and the hillside sense without unnecessarily limiting it to hills or mountains.
+- **Mëssbrauch** (misuse [wrong use]): The translated gloss more directly captures the intended sense of inappropriate use, while the zero-shot gloss's requirement that the use be harmful is somewhat less central to the meaning.
+- **Niewenhodenentzündung** (epididymitis): The translated gloss is more concise and directly identifies epididymitis, while the zero-shot gloss includes unnecessary anatomical detail.
+- **Rekonstruktioun** (reconstruction): The translated gloss is more concise and captures the core restorative meaning without adding usage-specific examples.
+- **Wandmillen** (windmill): The translated gloss is more direct and general, whereas the zero-shot gloss unnecessarily restricts the referent to a building and adds purpose-specific detail.
+- **entwerfen** (to design [a building, a machine]): The translated gloss is a concise, general definition of the intended design sense without adding usage-specific examples.
+- **Schmelzaarbechter** (steelworker): The translated gloss is more direct and general, while the zero-shot gloss adds potentially unnecessary restrictions about the workplace and processing metal.
+- **beleeëren** (to cover): The translated gloss is closer to the intended sense of covering or occupying something, whereas the zero-shot gloss shifts toward sealing or closing.
+- **Exploitatioun** (operation): The translated gloss more directly captures the general sense of operating or running something, while the zero-shot gloss adds an arguably overly specific emphasis on organization and technical contexts.
+- **vertässelen** (to mislay): The translated gloss clearly expresses the intended meaning of mislaying, while the zero-shot gloss changes the referent of “find again” from the object to the location.
+- **iwwerfléien** (to overfly): The translated gloss is more concise and directly captures the general meaning without adding unnecessary detail about the means of flight or the type of object flown over.
+- **rembourséieren** (to reimburse): The translated gloss more directly conveys reimbursement or compensation, while the zero-shot gloss partly blends the intended sense with the separate sense of repaying a debt.
+- **Gewerkschaftler** ((trade) unionist): The translated gloss is closer to the core meaning of trade unionist, although it unnecessarily limits the person to a worker and is morphologically circular.
+- **Drama** (drama [play for the theatre]): The translated gloss more directly captures the general sense of a theatre play and avoids the zero-shot gloss's unnecessary restriction to serious or conflict-rich stories.
+- **Idealismus** (idealism): The translated gloss more directly captures the broad personal-ethical sense illustrated by the example sentence, while the zero-shot gloss is a narrower philosophical characterization.
+- **onbestänneg** (unsettled): The translated gloss is more concise and avoids adding the nonessential frequency claim found in the zero-shot gloss.
+- **uféieren** (to lead [to walk at the head of]): The translated gloss is more general and directly captures being at the head of others without unnecessarily limiting the leader to a person or animal.
+- **isoléieren** (to isolate): The translated gloss states the core meaning directly without adding restrictive or usage-specific implications.
+- **begleeden** (to go with): The translated gloss states the general sense directly without adding purpose-specific details that may misleadingly seem obligatory.
+- **Dréibuch** (screenplay): The translated gloss is closer to the LOD sense of a screenplay, whereas the zero-shot gloss improperly includes theatre scripts.
+- **Macho** (macho): The translated gloss is preferable because it captures the core meaning without adding the more specific and not universally necessary element of contempt for women.
+- **klinzeg** (tiny): The translated gloss is more concise and directly captures the intended meaning, while the zero-shot gloss is redundant.
+- **spueren** (to save [to economize]): The translated gloss directly conveys the intended economizing sense, while the zero-shot gloss shifts toward the separate sense of saving money or resources for later.
+- **stëbseg** (dusty): The translated gloss is more precise because it directly identifies dust rather than the broader notion of fine dirt.
+- **Gesangbuch** (songbook): The translated gloss is preferred because it gives the general intended meaning without adding a potentially misleading usage-specific religious association.
+- **Polizist** (policeman): The translated gloss is gender-neutral and gives the core meaning without adding a potentially restrictive description of duties.
+- **zesummenzielen** (to add up [to total]): The translated gloss is preferred because it states the general meaning directly without adding unnecessary details about several things or the purpose of obtaining a sum.
+- **Ausstellung** (issue): The translated gloss identifies the intended sense of Ausstellung, while the zero-shot gloss gives an unrelated newspaper-or-magazine meaning of the English translation “issue”.
+- **Zuel** (number [arithmetical value]): The translated gloss captures the intended abstract arithmetical sense, including the use in “the number 13,” while the zero-shot gloss conflates it with the separate quantity sense.
+- **schwätzen** (to speak [a language]): The translated gloss is more concise and directly captures the language-specific sense without adding communicative-purpose detail.
+- **Garage** (garage [building for vehicles]): The translated gloss more cleanly captures the intended vehicle-storage sense without introducing the separate repair-shop sense.
+- **Haaptacteur** (lead actor): The translated gloss is more concise and captures the intended sense without adding usage-context details.
+- **England** ((Great) Britain): The translated gloss is concise and factually accurate, although it gives the word's other sense, while the zero-shot gloss attempts the intended sense but contains substantial factual inaccuracies.
+- **Administratioun** (management): The translated gloss is more concise and general, while the zero-shot gloss unnecessarily foregrounds particular organizational contexts.
+- **Tromp** (trump [playing card]): The translated gloss gives the standard defining feature of a trump card more precisely, while the zero-shot gloss can be read as overstating that every trump necessarily beats every other card.
+- **Horizont** (horizon [boundary at which earth and sky seem to meet]): The translated gloss is a clear and accurate definition of the intended physical-horizon sense.
+- **Modus** (mode [manner, method]): The translated gloss is slightly broader and more directly captures a mode as the manner in which something is done or occurs.
+- **Vestiär** (changing room): The translated gloss is more concise and directly captures a changing room without adding the less essential detail of taking clothes off.
+- **Stil** (class [style]): The translated gloss captures the intended sense shown by a stylish outfit having class, while the zero-shot gloss describes a different sense of Stil.
+- **Krunnewaasser** (tap water): The translated gloss more directly captures the general meaning of tap water without adding restrictions concerning potability or public supply.
+- **rivaliséieren** (to compete): The translated gloss states the general meaning more directly and without adding particular types of competitive goals.
+- **taktesch** (tactical): The translated gloss directly captures the general meaning of the adjective, whereas the zero-shot gloss imposes an unjustified short-term-goal restriction.
+- **norwegesch** (Norwegian): The translated gloss is preferred because it more fully and directly captures the adjectival meaning of “Norwegian,” including cultural and linguistic reference.
+- **Këppchen** (fingertip): The translated gloss directly and accurately defines the intended sense without adding non-definitional typical-use details.
+- **Eremit** (hermit): The translated gloss is preferable because it states the core meaning without adding a typical but non-definitional religious motivation.
+- **Hal** (hall [large room]): The translated gloss is more concise and closer to the core meaning of a large room, while the zero-shot gloss adds more usage-specific and structural detail.
+- **Iwwerhang** (overhang): The translated gloss is preferable because it gives the general meaning without adding a list of typical objects.
+- **Bezuelung** ((no English translation)): The translated gloss more directly and generally captures the intended sense, whereas the zero-shot gloss unnecessarily limits it to commercial consideration for goods or services.
+- **Eritreeër** (Eritrean): The translated gloss directly and accurately identifies the intended nationality, while the zero-shot gloss is too nonspecific to distinguish Eritreans from people of other northeastern African countries.
+- **Grupp** (group [band]): The translated gloss directly identifies the intended musical-band sense, while the zero-shot gloss describes a different, general sense of the noun.
+- **Nonchalance** (nonchalance): The translated gloss more precisely conveys the detached, unconcerned attitude central to nonchalance, while the zero-shot gloss is slightly more general.
+- **minimal** (minimum): The translated gloss is preferred because it directly and concisely captures the minimum sense illustrated by a minimum contract duration.
+- **Widderruff** (withdrawal): The translated gloss is equally clear while expressing the sense more generally and without usage-specific examples.
+- **Suicide** (suicide): The translated gloss is more concise and accurate because it does not add the potentially restrictive requirement that the act be conscious.
+- **Kalzong** (underpants): The translated gloss is preferred because it directly captures the male underpants sense, while the zero-shot gloss is overly broad.
+- **Clientèle** (clientele): The translated gloss is concise and accurately captures the general meaning without adding the potentially restrictive implication of regular custom.
+- **ergatteren** (to grab): The translated gloss better captures ergatteren as grabbing or obtaining something, including nonphysical objects such as available places.
+- **Hauf** (bonnet [headgear]): The translated gloss is more neutral and general, while the zero-shot gloss adds material and weather details that are not inherent to the meaning.
+- **zougoen** (to close): The translated gloss is equally clear and accurate while avoiding the usage-specific list of objects in the zero-shot gloss.
+- **Cyclist** (cyclist): The translated gloss is preferable because it defines the sense directly without adding usage-specific contextual details.
+- **zesummeféieren** (to bring together): The translated gloss is preferable because it more directly covers the general sense of combining or uniting entities, including the merger of services in the example.
+- **Mowéi** (stomach ache): The translated gloss is preferable because it directly defines the sense as stomach pain, while the zero-shot gloss broadens it to include non-painful discomfort.
+- **Stack** (plant): The translated gloss conveys the intended sense directly, whereas the zero-shot gloss is too broad and describes the general translation word rather than this Luxembourgish sense.
+- **keimen** (to sprout): The translated gloss is preferred because it captures the general sprouting sense without limiting it to seeds or bulbs.
+- **Kinesitherapie** (physiotherapy): The translated gloss is preferable because it more fully captures physiotherapy, including modalities beyond movement-based exercise.
+- **Véiereck** (rectangle): The translated gloss matches the LOD's intended quadrilateral sense, whereas the zero-shot gloss incorrectly narrows it to a rectangle.
+- **iwwerflächlech** (superficial): The translated gloss conveys the intended meaning of inadequate or insufficiently thorough work, while the zero-shot gloss gives a different, literal sense.
+- **hospitaliséieren** (to hospitalize): The translated gloss is preferred because it states the core meaning directly without adding potentially nonessential details about cause and treatment.
+- **reliéis** (religious [devout, pious]): The translated gloss more directly captures the general meaning of devout or pious without adding a potentially restrictive behavioral requirement.
+- **Prouf** (to test): The translated gloss directly captures the intended sense, while the zero-shot gloss instead describes the separate noun sense of a trial or test.
+- **verreesen** (to travel): The translated gloss is a direct, general definition of the intended sense, whereas the zero-shot gloss unnecessarily restricts it to leaving one's homeland.
+- **Adel** (aristocracy): The translated gloss is more concise and definitional, while the zero-shot gloss includes a typicality qualifier and is slightly less direct.
+- **Helm** (helmet): The translated gloss is a concise general definition, while the zero-shot gloss unnecessarily incorporates usage examples into the meaning.
+- **lauden** (to ring [a bell]): The translated gloss states the general bell-ringing sense more directly, whereas the zero-shot gloss is unnecessarily limited to a Klackespill.
