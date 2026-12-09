@@ -44,7 +44,7 @@ This will create the file `output/zero_shot_generated_glosses.csv` with generate
 
 
 ### Step 5: Evaluate the translation quality of the translated glosses
-To evaluate the translation quality of the translated glosses (using human post-edited translations), `src/05_evaluate_translations.py` can be used. It reports BLEU, chrF++, TER, the acceptance ratio and the length ratio, and saves them to `output/translation_metrics.csv` (overwritten on every run). It reads the post-edited translations from `output/translation_annotations.csv` (columns `lux_definition`, `necessary_edits` and `annotator`).
+To evaluate the translation quality of the translated glosses (using human post-edited translations), `src/05_evaluate_translations.py` can be used. It reports BLEU, chrF++, TER, the acceptance ratio and the length ratio, and saves them to `output/translation_metrics.csv` (overwritten on every run). It reads the post-edited translations from `output/translation_annotations.csv` (columns `code`, `lux_definition`, `necessary_edits`, `done` and `annotator`). Only rows with an entry in `done` are evaluated.
 
 
 ### Step 6 (optional): Compare zero-shot and translated glosses with an LLM judge

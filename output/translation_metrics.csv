@@ -1,0 +1,2 @@
+annotator,n_samples,acceptance_ratio,bleu,chrf++,ter,length_ratio
+Fred,100,0.69,0.8908760348851443,94.40581014712075,6.1946902654867255,1.008849557522124
