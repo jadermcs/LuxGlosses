@@ -1,6 +1,7 @@
 """Shared code for the experiment on made-up words and for Steps 3 and 6 (model, API calls, LOD).
 
-Uses the same model, prompt (src/utils/zero_shot_prompt.py) and API cache as the main pipeline.
+Uses the same model and API cache as the main pipeline; the bare zero-shot prompt is in
+src/utils/zero_shot_prompt.py.
 """
 import json
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -90,7 +91,7 @@ def sense_list(senses):
 
 def generate_gloss(client, word, pos=None, en_word=None, en_definition=None,
                    use_en_word=True, use_hint=True, temperature=0.1, suffix="", cache_tag=None):
-    """Zero-shot gloss with the Step 4 prompt; parts of the context can be left out."""
+    """Zero-shot gloss with the bare prompt (zero_shot_prompt), i.e. without the LOD context of Step 4."""
     dis = disambiguation(en_word if use_en_word else None, en_definition if (use_en_word and use_hint) else None)
     prompt = zero_shot_prompt(word, pos_name(pos) if pos else None, dis, suffix=suffix)
     return client.create(cache_tag=cache_tag, **openai_request(MODEL, prompt, temperature=temperature)).strip()

@@ -13,7 +13,7 @@ runs reuse it and query the model:
 check it by hand (the column closest_real_word helps) and delete rows that are real words
 or obvious variants of one; they are then left out.
 
-Each word is glossed in two conditions, with the Step 4 prompt without English:
+Each word is glossed in two conditions, with the bare prompt (word and part of speech only):
   forced   the model is asked for a definition
   abstain  the model may answer UNKNOWN if it does not know the word
 An LLM classifier decides whether each response gives a definition. Real words that get a

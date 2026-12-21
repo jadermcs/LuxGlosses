@@ -6,20 +6,27 @@ from google.genai import types
 try:
     from src.utils.openai_cache import CachedOpenAI
     from src.utils.lod_pos import pos_name
-    from src.utils.zero_shot_prompt import disambiguation as make_disambiguation, zero_shot_prompt, openai_request
+    from src.utils.zero_shot_prompt import context_prompt, translation, openai_request
 except ImportError:
     from utils.openai_cache import CachedOpenAI
     from utils.lod_pos import pos_name
-    from utils.zero_shot_prompt import disambiguation as make_disambiguation, zero_shot_prompt, openai_request
+    from utils.zero_shot_prompt import context_prompt, translation, openai_request
 
 OPENAI_MODEL = "gpt-5.6-terra"
 N_SAMPLES = 1000
 SEED = 42
 
-def generate_luxembourgish_gloss(client, word, pos, disambiguation):
+def generate_luxembourgish_gloss(client, row):
 
-    # The prompt is shared with the experiments in src/experiments/ (see src/utils/zero_shot_prompt.py)
-    prompt = {"text": zero_shot_prompt(word, pos, disambiguation)}
+    # Same LOD information as Step 3 (translations, clarifiers, example sentence), without the
+    # list of the word's other senses; see src/utils/zero_shot_prompt.py
+    prompt = {"text": context_prompt(
+        row["lemma"], pos_name(row["pos"]),
+        translation(row["en_word"], row["en_definition"]),
+        translation(row["de_word"], row["de_definition"]),
+        translation(row["fr_word"], row["fr_definition"]),
+        row["sentence"],
+    )}
 
     if type(client) == genai.client.Client:
         response = client.models.generate_content(
@@ -53,14 +60,8 @@ if __name__ == "__main__":
     df = df.sample(frac=1, random_state=SEED).head(N_SAMPLES)
     for idx, row in df.iterrows():
         word = row["lemma"]
-        disambiguation = make_disambiguation(row["en_word"], row["en_definition"])
         try:
-            gloss = generate_luxembourgish_gloss(
-                client,
-                word,
-                pos_name(row["pos"]),
-                disambiguation,
-            )
+            gloss = generate_luxembourgish_gloss(client, row)
             df.at[idx, "gloss"] = gloss
             print(f"Word: {word}")
             print(f"Gloss in Luxembourgish: {gloss}")

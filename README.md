@@ -40,7 +40,7 @@ To create a dataset of zero-shot LLM-generated glosses for Luxembourgish words (
 ```bash
 python src/04_generate_zero_shot_glosses.py
 ```
-This will create the file `output/zero_shot_generated_glosses.csv` with generated glosses (given the word, its part of speech and its English translation) for a random sample of 1,000 word senses that have a translated gloss from Step 3 (`N_SAMPLES`, sampled with a fixed `SEED`). Raising `N_SAMPLES` keeps the existing sample and adds new senses to it.
+This will create the file `output/zero_shot_generated_glosses.csv` with generated glosses for a random sample of 1,000 word senses that have a translated gloss from Step 3 (`N_SAMPLES`, sampled with a fixed `SEED`). Raising `N_SAMPLES` keeps the existing sample and adds new senses to it. The model is given the word, its part of speech and the same LOD information about the sense that Step 3 uses (English, German and French translations with their clarifiers, and the example sentence), but not the list of the word's other senses and no WordNet candidates (prompt: `context_prompt` in `src/utils/zero_shot_prompt.py`).
 
 
 ### Step 5: Evaluate the translation quality of the translated glosses
@@ -80,7 +80,7 @@ In the explanations, the judge's "Gloss A"/"Gloss B" are replaced by "the zero-s
 
 
 ### Experiment: made-up words
-`src/experiments/exp_nonce_words.py` tests whether the model defines words that do not exist: 100 made-up Luxembourgish-looking words and 100 real control words, glossed with the Step 4 prompt, with and without the option to answer `UNKNOWN`. It uses the same model, zero-shot prompt (`src/utils/zero_shot_prompt.py`) and API cache as the main pipeline, needs the LOD XML, and writes its results to `output/experiments/` (main output: `nonce_summary.csv`). Real words that get a definition are judged `correct` (any real sense), `other_sense` or `incorrect` by an LLM judge.
+`src/experiments/exp_nonce_words.py` tests whether the model defines words that do not exist: 100 made-up Luxembourgish-looking words and 100 real control words, glossed with a bare prompt (word and part of speech only), with and without the option to answer `UNKNOWN`. It uses the same model and API cache as the main pipeline (prompt: `zero_shot_prompt` in `src/utils/zero_shot_prompt.py`), needs the LOD XML, and writes its results to `output/experiments/` (main output: `nonce_summary.csv`). Real words that get a definition are judged `correct` (any real sense), `other_sense` or `incorrect` by an LLM judge.
 
 Run it with `python src/experiments/exp_nonce_words.py`. It only writes its word list to `output/experiments/nonce_words.csv` on the first run and queries the model on the second run: in between, check the made-up words by hand (the column `closest_real_word` helps) and delete rows that are real words. It sends up to 8 requests in parallel.
 
